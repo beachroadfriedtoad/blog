@@ -1,0 +1,5 @@
+baseURL = 'https://beachroadfriedtoad.github.io/'
+languageCode = 'en-us'
+title = 'beach road fried toad'
+theme = "simplist"
+description = "welcome to easy's caprese salad lounge"

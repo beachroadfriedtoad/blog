@@ -1,0 +1,4 @@
+[submodule "brft/public"]
+	path = brft/public
+	url = https://github.com/beachroadfriedtoad/beachroadfriedtoad.github.io.git
+	branch = main
